@@ -1,0 +1,5 @@
+title: AI Employees Guide
+description: Practical guides on AI agents and AI employees for business, from the team at Morrow.
+theme: minima
+plugins:
+  - jekyll-seo-tag
